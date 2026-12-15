@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1">
+        <title>Resume | Kalu Ram</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav>
+            <strong>Student Portfolio</strong>
+            <div>
+                <a href="index.html">Resume</a>
+                <a href="biodata.html">Bio-data</a>
+            </div>
+        </nav>
+        <main>
+            <p class="tag">COMPUTER SCIENCE &amp; ENGINEERING</p>
+            <h1>Kalu Ram M Sirvi</h1>
+            <p>Engineering student | Sir M. Visvesvaraya Institute of Technology</p>
+            <h2>Career Objective</h2>
+            <p>To develop computing skills and build useful web applications.</p>
+            <h2>Education</h2>
+            <p>B.E. in Computer Science and Engineering, fifth semester.</p>
+            <h2>Technical Interests</h2>
+            <ul>
+                <li>Web development: HTML, CSS and JavaScript</li>
+                <li>Programming and problem solving</li>
+            </ul>
+            <h2>Academic Project</h2>
+            <p>Web Technology Lab: Resume and online registration website.</p>
+            <button id="details" type="button">Show interests</button>
+            <p id="interests" hidden>Learning new technologies and building web pages.</p>
+            <button onclick="window.print()" type="button">Print resume</button>
+        </main>
+        <script src="https://code.jquery.com/jquery-3.6.1.min.js"></script>
+        <script>
+            $('#details').on('click', function () {
+                const item = $('#interests');
+                item.prop('hidden', !item.prop('hidden'));
+                $(this).text(item.prop('hidden') ? 'Show interests' : 'Hide interests');
+            });
+        </script>
+    </body>
+</html>
