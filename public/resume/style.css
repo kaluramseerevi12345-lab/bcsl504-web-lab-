@@ -97,3 +97,13 @@ h2 {
     font-size: 19px;
     border-bottom: 1px solid #dce5ef;
 }
+
+.profile-pic {
+    display: block;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 50%;
+    border: 3px solid #183b63;
+    margin: 0 auto 16px;
+}
